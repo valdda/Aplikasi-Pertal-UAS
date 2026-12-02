@@ -1,25 +1,52 @@
-# Aplikasi-Pertal-UAS
+# 📚 PERTAL - Perpustakaan Digital
 
-# PERTAL - Perpustakaan Digital
+**PERTAL (Perpustakaan Digital)** adalah aplikasi perpustakaan sederhana berbasis **Python** yang dibuat untuk membantu pengguna dalam melihat, mencari, meminjam, mengembalikan, dan melihat riwayat buku.
 
-**PERTAL (Perpustakaan Digital)** adalah aplikasi perpustakaan berbasis **Python** yang dibuat untuk membantu mengelola data buku, anggota, dan peminjaman buku secara sederhana melalui **terminal**.
+Aplikasi ini dibuat sebagai **projek pembelajaran X-PPLG** untuk menerapkan dasar-dasar pemrograman Python, seperti variabel, tipe data, operator, percabangan, perulangan, list, dan function.
 
-Aplikasi ini memiliki dua jenis pengguna, yaitu **User** dan **Admin**. User dapat membuat akun sendiri dan menggunakan fitur perpustakaan, sedangkan Admin memiliki akses untuk mengelola data buku dan melihat data anggota serta peminjaman.
+## 🎨 Desain / Mockup Figma
 
-## Fitur Aplikasi
+Desain tampilan aplikasi dibuat menggunakan **Figma** sebagai rancangan UI/UX sebelum aplikasi dikembangkan.
 
-### User
-- Daftar akun menggunakan username dan password
-- Login sebagai User
+🔗 **Figma:** [Link Figma akan ditambahkan di sini]
+
+---
+
+## 📌 Use Case Diagram
+
+Use Case Diagram menggambarkan hubungan antara pengguna dengan fitur-fitur yang tersedia di dalam aplikasi PERTAL.
+
+Terdapat 2 aktor utama:
+
+- **User / Anggota** — melakukan pendaftaran, login, melihat dan mencari buku, meminjam, mengembalikan, serta melihat riwayat peminjaman.
+- **Admin / Pustakawan** — mengelola data buku, anggota, peminjaman, dan pengembalian.
+
+🔗 **Use Case Diagram:** [Link / File Use Case akan ditambahkan di sini]
+
+---
+
+## 🔄 Flowchart
+
+Flowchart menggambarkan alur kerja aplikasi PERTAL mulai dari menu utama, proses login, pemilihan menu User/Admin, sampai pengguna melakukan logout atau keluar dari aplikasi.
+
+🔗 **Flowchart:** [Link / File Flowchart akan ditambahkan di sini]
+
+---
+
+## 👤 Fitur User
+
+- Daftar akun
+- Login user
 - Melihat daftar buku
-- Mencari buku berdasarkan judul
+- Mencari buku
 - Meminjam buku
 - Mengembalikan buku
 - Melihat riwayat peminjaman
 - Logout
 
-### Admin
-- Login menggunakan akun Admin
+## 👨‍💼 Fitur Admin
+
+- Login admin
 - Menambahkan buku
 - Mengedit data buku
 - Menghapus buku
@@ -28,72 +55,60 @@ Aplikasi ini memiliki dua jenis pengguna, yaitu **User** dan **Admin**. User dap
 - Melihat data pengembalian
 - Logout
 
-## Teknologi yang Digunakan
+---
 
-- **Bahasa Pemrograman:** Python
+## 🛠️ Teknologi yang Digunakan
+
+- **Bahasa:** Python
 - **Platform:** Terminal / Command Prompt
-- **Penyimpanan Data:** List/Array Python
-- **Konsep Pemrograman:** Variabel, tipe data, input/output, percabangan, perulangan, function, dan operator.
+- **Desain UI/UX:** Figma
+- **Data:** List / Array
+- **Konsep:** Variabel, tipe data, operator, percabangan, perulangan, dan function
 
-## Tujuan Pembuatan
+---
 
-Aplikasi ini dibuat sebagai projek pembelajaran untuk menerapkan dasar-dasar pemrograman Python dalam sebuah aplikasi sederhana yang memiliki permasalahan nyata, yaitu pengelolaan perpustakaan.
+## 🎯 Tujuan
 
-Melalui aplikasi ini, pengguna dapat melakukan proses peminjaman dan pengembalian buku, sedangkan admin dapat mengelola data perpustakaan.
+PERTAL dibuat untuk menerapkan konsep dasar pemrograman ke dalam sebuah aplikasi sederhana yang memiliki permasalahan nyata, yaitu pengelolaan data buku dan peminjaman di perpustakaan.
 
-## Akun Admin
+---
 
-Akun Admin sudah tersedia secara langsung di dalam program:
+## ⚠️ Kekurangan
 
-Username : admin
-Password : admin123
+- Data masih disimpan di dalam list sehingga akan hilang ketika program ditutup.
+- Aplikasi masih berbasis terminal dan belum menggunakan GUI.
+- Belum menggunakan database.
+- Sistem keamanan akun masih sederhana.
 
+---
 
-## Cara Menjalankan
+## 🚀 Pengembangan Selanjutnya
 
-1. Pastikan Python sudah terinstall di komputer.
-2. Download atau clone repository ini.
-3. Buka folder project melalui VS Code atau terminal.
-4. Jalankan file Python menggunakan perintah:
-   `main.py`
-5. Aplikasi akan berjalan melalui terminal.
+Aplikasi dapat dikembangkan dengan:
 
-## Struktur Data
-
-**Data buku memiliki tiga bagian:**
-
-[Judul Buku, Penulis, Stok]
-
-**Contoh:**
-
-["Laskar Pelangi", "Andrea Hirata", 3]
-
-**Data peminjaman memiliki tiga bagian:**
-
-[Username, Judul Buku, Status]
-
-**Contoh:**
-
-["azam", "Laskar Pelangi", "Dipinjam"]
-
-
-## Kekurangan Aplikasi
-
-Aplikasi ini masih menggunakan penyimpanan data berupa **list**, sehingga data tidak tersimpan secara permanen. Jika program ditutup, data anggota, buku yang ditambahkan, dan data peminjaman akan kembali seperti kondisi awal.
-
-Selain itu, aplikasi masih berbasis terminal dan belum menggunakan database atau tampilan GUI.
-
-
-## Pengembangan Selanjutnya
-
-Aplikasi ini dapat dikembangkan dengan:
-- Menggunakan database seperti MySQL atau SQLite.
+- Menggunakan database seperti SQLite atau MySQL.
 - Membuat tampilan GUI atau website.
 - Menambahkan tanggal peminjaman dan pengembalian.
 - Menambahkan batas waktu peminjaman.
-- Menambahkan fitur denda keterlambatan.
-- Menambahkan sistem keamanan password yang lebih baik.
+- Menambahkan sistem denda.
+- Meningkatkan keamanan password.
 
-## Tentang Project
+---
 
-Project ini dibuat sebagai tugas pembelajaran **Pemrograman Dasar / PPLG** untuk menerapkan konsep fundamental Python ke dalam sebuah aplikasi sederhana.
+## 📂 Struktur Program
+
+Program PERTAL memiliki beberapa fungsi utama, antara lain:
+
+- `daftar_user()` → membuat akun user.
+- `login_user()` → melakukan login user.
+- `login_admin()` → melakukan login admin.
+- `tampilkan_buku()` → menampilkan daftar buku.
+- `cari_buku()` → mencari buku.
+- `pinjam_buku()` → melakukan peminjaman.
+- `kembalikan_buku()` → melakukan pengembalian.
+- `riwayat()` → melihat riwayat peminjaman.
+- `tambah_buku()` → menambahkan buku.
+- `edit_buku()` → mengubah data buku.
+- `hapus_buku()` → menghapus buku.
+
+> **PERTAL** dibuat sebagai projek pembelajaran untuk menerapkan dasar-dasar pemrograman Python dalam pembuatan aplikasi perpustakaan digital.

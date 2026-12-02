@@ -21,7 +21,9 @@ Terdapat 2 aktor utama:
 - **User / Anggota** — melakukan pendaftaran, login, melihat dan mencari buku, meminjam, mengembalikan, serta melihat riwayat peminjaman.
 - **Admin / Pustakawan** — mengelola data buku, anggota, peminjaman, dan pengembalian.
 
-🔗 **Use Case Diagram:** [Link / File Use Case akan ditambahkan di sini]
+🔗 **Use Case Diagram:**
+![Output Program](Flowchart-Perpus.drawio.png)
+
 
 ---
 

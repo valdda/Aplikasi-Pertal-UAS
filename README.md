@@ -120,3 +120,21 @@ python `main.py`
 ## Kesimpulan
 
 PERTAL merupakan aplikasi perpustakaan sederhana yang dibuat untuk menerapkan dasar-dasar pemrograman Python. Aplikasi ini memiliki fitur untuk user dan admin dalam mengelola buku serta proses peminjaman dan pengembalian.
+
+## Output
+
+![Output 1](Output1.png)
+
+![Output 2](Output2.png)
+
+![Output 3](Output3.png)
+
+![Output 4](Output4.png)
+
+![Output 5](Output5.png)
+
+![Output 6](Output6.png)
+
+![Output 7](Output7.png)
+
+

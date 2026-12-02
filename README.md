@@ -67,15 +67,11 @@ python main.py
 
 Data buku memiliki tiga bagian:
 
-```text
 [Judul Buku, Penulis, Stok]
-```
 
 Contoh:
 
-```python
 ["Laskar Pelangi", "Andrea Hirata", 3]
-```
 
 Data peminjaman memiliki tiga bagian:
 

@@ -115,9 +115,7 @@ Password: `admin123`
 3. Buka folder project melalui Terminal atau Command Prompt.
 4. Jalankan file Python dengan perintah:
 
-```bash
-python nama_file.py
-```
+python `main.py`
 
 ## Kesimpulan
 

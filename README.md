@@ -58,7 +58,7 @@ Password : admin123
 4. Jalankan file Python menggunakan perintah:
 
 ```bash
-python nama_file.py
+python main.py
 ```
 
 5. Aplikasi akan berjalan melalui terminal.

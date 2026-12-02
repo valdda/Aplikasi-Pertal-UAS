@@ -45,10 +45,9 @@ Melalui aplikasi ini, pengguna dapat melakukan proses peminjaman dan pengembalia
 
 Akun Admin sudah tersedia secara langsung di dalam program:
 
-```text
 Username : admin
 Password : admin123
-```
+
 
 ## Cara Menjalankan
 
@@ -57,31 +56,36 @@ Password : admin123
 3. Buka folder project melalui VS Code atau terminal.
 4. Jalankan file Python menggunakan perintah:
 
-```
-main.py
-```
+`main.py`
+
 
 5. Aplikasi akan berjalan melalui terminal.
 
 ## Struktur Data
 
 Data buku memiliki tiga bagian:
+
 [Judul Buku, Penulis, Stok]
 
 Contoh:
+
 ["Laskar Pelangi", "Andrea Hirata", 3]
 
 Data peminjaman memiliki tiga bagian:
+
 [Username, Judul Buku, Status]
 
 Contoh:
+
 ["azam", "Laskar Pelangi", "Dipinjam"]
+
 
 ## Kekurangan Aplikasi
 
 Aplikasi ini masih menggunakan penyimpanan data berupa **list**, sehingga data tidak tersimpan secara permanen. Jika program ditutup, data anggota, buku yang ditambahkan, dan data peminjaman akan kembali seperti kondisi awal.
 
 Selain itu, aplikasi masih berbasis terminal dan belum menggunakan database atau tampilan GUI.
+
 
 ## Pengembangan Selanjutnya
 

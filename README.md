@@ -55,10 +55,7 @@ Password : admin123
 2. Download atau clone repository ini.
 3. Buka folder project melalui VS Code atau terminal.
 4. Jalankan file Python menggunakan perintah:
-
-`main.py`
-
-
+   `main.py`
 5. Aplikasi akan berjalan melalui terminal.
 
 ## Struktur Data

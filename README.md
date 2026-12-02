@@ -60,7 +60,7 @@ Password : admin123
 
 ## Struktur Data
 
-Data buku memiliki tiga bagian:
+**Data buku memiliki tiga bagian:**
 
 [Judul Buku, Penulis, Stok]
 
@@ -68,11 +68,11 @@ Contoh:
 
 ["Laskar Pelangi", "Andrea Hirata", 3]
 
-Data peminjaman memiliki tiga bagian:
+**Data peminjaman memiliki tiga bagian:**
 
 [Username, Judul Buku, Status]
 
-Contoh:
+**Contoh:**
 
 ["azam", "Laskar Pelangi", "Dipinjam"]
 

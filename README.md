@@ -64,7 +64,7 @@ Password : admin123
 
 [Judul Buku, Penulis, Stok]
 
-Contoh:
+**Contoh:**
 
 ["Laskar Pelangi", "Andrea Hirata", 3]
 

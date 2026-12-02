@@ -22,7 +22,7 @@ Terdapat 2 aktor utama:
 - **Admin / Pustakawan** — mengelola data buku, anggota, peminjaman, dan pengembalian.
 
 🔗 **Use Case Diagram:**
-![Output Program](Flowchart-Perpus.drawio.png)
+![Usecase Program](Usecase.png)
 
 
 ---
@@ -31,7 +31,9 @@ Terdapat 2 aktor utama:
 
 Flowchart menggambarkan alur kerja aplikasi PERTAL mulai dari menu utama, proses login, pemilihan menu User/Admin, sampai pengguna melakukan logout atau keluar dari aplikasi.
 
-🔗 **Flowchart:** [Link / File Flowchart akan ditambahkan di sini]
+🔗 **Flowchart:**
+![Flowchart Program](Flowchart.png)
+
 
 ---
 

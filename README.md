@@ -1,45 +1,41 @@
-# 📚 PERTAL - Perpustakaan Digital
+# PERTAL - Perpustakaan Digital
 
-**PERTAL (Perpustakaan Digital)** adalah aplikasi perpustakaan sederhana berbasis **Python** yang dibuat untuk membantu pengguna dalam melihat, mencari, meminjam, mengembalikan, dan melihat riwayat buku.
+PERTAL (Perpustakaan Digital) adalah aplikasi perpustakaan sederhana berbasis Python yang digunakan untuk mengelola data buku, anggota, dan peminjaman buku.
 
-Aplikasi ini dibuat sebagai **projek pembelajaran X-PPLG** untuk menerapkan dasar-dasar pemrograman Python, seperti variabel, tipe data, operator, percabangan, perulangan, list, dan function.
+Aplikasi ini dibuat sebagai projek pembelajaran X-PPLG untuk menerapkan dasar-dasar pemrograman Python seperti variabel, tipe data, operator, percabangan, perulangan, list, dan function.
 
-## 🎨 Desain / Mockup Figma
+## Desain / Mockup Figma
 
-Desain tampilan aplikasi dibuat menggunakan **Figma** sebagai rancangan UI/UX sebelum aplikasi dikembangkan.
+Desain tampilan aplikasi dibuat menggunakan Figma sebagai rancangan UI/UX sebelum aplikasi dikembangkan.
 
-🔗 **Figma:** [Link Figma akan ditambahkan di sini]
+Figma: [Link Figma akan ditambahkan di sini]
 
----
+## Use Case Diagram
 
-## 📌 Use Case Diagram
+Use Case Diagram digunakan untuk menggambarkan hubungan antara pengguna dengan fitur yang tersedia pada aplikasi PERTAL.
 
-Use Case Diagram menggambarkan hubungan antara pengguna dengan fitur-fitur yang tersedia di dalam aplikasi PERTAL.
+Terdapat dua aktor utama, yaitu:
 
-Terdapat 2 aktor utama:
+- User / Anggota
+- Admin / Pustakawan
 
-- **User / Anggota** — melakukan pendaftaran, login, melihat dan mencari buku, meminjam, mengembalikan, serta melihat riwayat peminjaman.
-- **Admin / Pustakawan** — mengelola data buku, anggota, peminjaman, dan pengembalian.
+User dapat melakukan pendaftaran, login, melihat buku, mencari buku, meminjam buku, mengembalikan buku, dan melihat riwayat peminjaman.
 
-🔗 **Use Case Diagram:**
+Admin dapat login, menambahkan buku, mengedit buku, menghapus buku, melihat data anggota, melihat data peminjaman, dan melihat data pengembalian.
+
+Use Case Diagram:
 
 ![Usecase Program](Usecase.png)
 
+## Flowchart
 
----
+Flowchart digunakan untuk menggambarkan alur kerja aplikasi PERTAL, mulai dari menu utama, proses login, pemilihan menu User atau Admin, proses pengelolaan buku dan peminjaman, hingga logout.
 
-## 🔄 Flowchart
-
-Flowchart menggambarkan alur kerja aplikasi PERTAL mulai dari menu utama, proses login, pemilihan menu User/Admin, sampai pengguna melakukan logout atau keluar dari aplikasi.
-
-🔗 **Flowchart:**
+Flowchart:
 
 ![Flowchart Program](Flowchart.png)
 
-
----
-
-## 👤 Fitur User
+## Fitur User
 
 - Daftar akun
 - Login user
@@ -50,7 +46,7 @@ Flowchart menggambarkan alur kerja aplikasi PERTAL mulai dari menu utama, proses
 - Melihat riwayat peminjaman
 - Logout
 
-## 👨‍💼 Fitur Admin
+## Fitur Admin
 
 - Login admin
 - Menambahkan buku
@@ -61,36 +57,28 @@ Flowchart menggambarkan alur kerja aplikasi PERTAL mulai dari menu utama, proses
 - Melihat data pengembalian
 - Logout
 
----
+## Teknologi yang Digunakan
 
-## 🛠️ Teknologi yang Digunakan
+- Bahasa pemrograman: Python
+- Platform: Terminal / Command Prompt
+- Desain UI/UX: Figma
+- Struktur data: List
+- Konsep pemrograman: Variabel, tipe data, operator, percabangan, perulangan, dan function
 
-- **Bahasa:** Python
-- **Platform:** Terminal / Command Prompt
-- **Desain UI/UX:** Figma
-- **Data:** List / Array
-- **Konsep:** Variabel, tipe data, operator, percabangan, perulangan, dan function
+## Tujuan
 
----
+PERTAL dibuat untuk menerapkan konsep dasar pemrograman ke dalam sebuah aplikasi sederhana yang berkaitan dengan pengelolaan perpustakaan.
 
-## 🎯 Tujuan
+## Kekurangan
 
-PERTAL dibuat untuk menerapkan konsep dasar pemrograman ke dalam sebuah aplikasi sederhana yang memiliki permasalahan nyata, yaitu pengelolaan data buku dan peminjaman di perpustakaan.
-
----
-
-## ⚠️ Kekurangan
-
-- Data masih disimpan di dalam list sehingga akan hilang ketika program ditutup.
-- Aplikasi masih berbasis terminal dan belum menggunakan GUI.
+- Data masih disimpan menggunakan list sehingga data akan hilang ketika program ditutup.
+- Aplikasi masih berbasis terminal.
 - Belum menggunakan database.
 - Sistem keamanan akun masih sederhana.
 
----
+## Pengembangan Selanjutnya
 
-## 🚀 Pengembangan Selanjutnya
-
-Aplikasi dapat dikembangkan dengan:
+Beberapa pengembangan yang dapat dilakukan adalah:
 
 - Menggunakan database seperti SQLite atau MySQL.
 - Membuat tampilan GUI atau website.
@@ -99,22 +87,38 @@ Aplikasi dapat dikembangkan dengan:
 - Menambahkan sistem denda.
 - Meningkatkan keamanan password.
 
----
+## Fungsi yang Digunakan
 
-## 📂 Struktur Program
+Beberapa fungsi utama yang terdapat dalam program:
 
-Program PERTAL memiliki beberapa fungsi utama, antara lain:
+- `daftar_user()` untuk membuat akun user.
+- `login_user()` untuk login user.
+- `login_admin()` untuk login admin.
+- `tampilkan_buku()` untuk menampilkan daftar buku.
+- `cari_buku()` untuk mencari buku.
+- `pinjam_buku()` untuk melakukan peminjaman.
+- `kembalikan_buku()` untuk melakukan pengembalian.
+- `riwayat()` untuk melihat riwayat peminjaman.
+- `tambah_buku()` untuk menambahkan buku.
+- `edit_buku()` untuk mengubah data buku.
+- `hapus_buku()` untuk menghapus buku.
 
-- `daftar_user()` → membuat akun user.
-- `login_user()` → melakukan login user.
-- `login_admin()` → melakukan login admin.
-- `tampilkan_buku()` → menampilkan daftar buku.
-- `cari_buku()` → mencari buku.
-- `pinjam_buku()` → melakukan peminjaman.
-- `kembalikan_buku()` → melakukan pengembalian.
-- `riwayat()` → melihat riwayat peminjaman.
-- `tambah_buku()` → menambahkan buku.
-- `edit_buku()` → mengubah data buku.
-- `hapus_buku()` → menghapus buku.
+## Akun Admin
 
-> **PERTAL** dibuat sebagai projek pembelajaran untuk menerapkan dasar-dasar pemrograman Python dalam pembuatan aplikasi perpustakaan digital.
+Username: `admin`  
+Password: `admin123`
+
+## Cara Menjalankan
+
+1. Pastikan Python sudah terinstall.
+2. Download atau clone repository PERTAL.
+3. Buka folder project melalui Terminal atau Command Prompt.
+4. Jalankan file Python dengan perintah:
+
+```bash
+python nama_file.py
+```
+
+## Kesimpulan
+
+PERTAL merupakan aplikasi perpustakaan sederhana yang dibuat untuk menerapkan dasar-dasar pemrograman Python. Aplikasi ini memiliki fitur untuk user dan admin dalam mengelola buku serta proses peminjaman dan pengembalian.

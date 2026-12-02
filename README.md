@@ -57,8 +57,8 @@ Password : admin123
 3. Buka folder project melalui VS Code atau terminal.
 4. Jalankan file Python menggunakan perintah:
 
-```bash
-python main.py
+```
+main.py
 ```
 
 5. Aplikasi akan berjalan melalui terminal.
@@ -66,24 +66,16 @@ python main.py
 ## Struktur Data
 
 Data buku memiliki tiga bagian:
-
 [Judul Buku, Penulis, Stok]
 
 Contoh:
-
 ["Laskar Pelangi", "Andrea Hirata", 3]
 
 Data peminjaman memiliki tiga bagian:
-
-```text
 [Username, Judul Buku, Status]
-```
 
 Contoh:
-
-```python
 ["azam", "Laskar Pelangi", "Dipinjam"]
-```
 
 ## Kekurangan Aplikasi
 

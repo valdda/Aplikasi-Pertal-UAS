@@ -8,7 +8,7 @@ Aplikasi ini dibuat sebagai projek pembelajaran X-PPLG untuk menerapkan dasar-da
 
 Desain tampilan aplikasi dibuat menggunakan Figma sebagai rancangan UI/UX sebelum aplikasi dikembangkan.
 
-Figma: [Link Figma akan ditambahkan di sini]
+Figma: [https://www.figma.com/proto/ucA8qalYMUWTgjtNIfKGfY/Untitled?node-id=53-371&p=f&t=1AN2kOjTkirUeFFa-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=14%3A5]
 
 ## Use Case Diagram
 

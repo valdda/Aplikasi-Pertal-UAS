@@ -27,14 +27,6 @@ Use Case Diagram:
 
 ![Usecase Program](Usecase.png)
 
-## Flowchart
-
-Flowchart digunakan untuk menggambarkan alur kerja aplikasi PERTAL, mulai dari menu utama, proses login, pemilihan menu User atau Admin, proses pengelolaan buku dan peminjaman, hingga logout.
-
-Flowchart:
-
-![Flowchart Program](Flowchart.png)
-
 ## Fitur User
 
 - Daftar akun
